@@ -4,7 +4,10 @@ p5-head-first-design-patterns - perl (Moose) equivalent to the Java exercises
     
 =head1 Description
 
-O'Reilly's Head First Design Patterns www.headfirstlabs.comE<sol>booksE<sol>hfdpE<sol>
+O'Reilly's Head First Design Patterns 
+
+    www.headfirstlabs.comE/books/hfdpE/
+
 book is written for java programmers.  But I write perl and I don't write java. (yet?)
 So I thought I would do the exercises in Moose.  Here is the result.  I'm not trying to 
 teach a class here just share my homework.  In order to follow what I have done you must 
