@@ -1,4 +1,4 @@
-# The Observer pattern
+# The Observer Pattern
 
 
 ## Initial WeatherData Implementation
