@@ -1,5 +1,5 @@
-# Chapter  2
-The Observer pattern
+# The Observer pattern
+
 
 ## Initial WeatherData Implementation
 
