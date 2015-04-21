@@ -11,6 +11,8 @@ There are a few Moose implementations of the Observer pattern in perl for your u
 
 ## Swinglike Tk with Observable
 
-I'm not a strong Tk user but the callback implementation does not appear to be an Observer pattern implementation and even though it approximates lambdas it doesn't appear to allow multiple callbacks.  As a consequence I just added an observer class in the callback and used the observer pattern from there.
+Inter OS GUI testing is problematic and since I want to have a Travis CI implementation from this repo the test file for this section is a .pl file and won't run with the top level Test::Harness or with prove.
+
+Also I'm not a strong Tk user but the callback implementation does not appear to be an Observer pattern implementation and even though it approximates lambdas (did Java just borrow the fat comma from perl?) it doesn't appear to allow multiple callbacks.  As a consequence I just added an observer class in the callback and used the observer pattern from there.
 
 The GUI is not automated in the test suite so you have to press the button and then exit out of the program for this test to run!
